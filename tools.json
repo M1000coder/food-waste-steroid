@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Waste share",
+  "unit": "% of food bought",
+  "fields": [
+   {
+    "label": "Wasted (kg/week)",
+    "default": 6.5
+   },
+   {
+    "label": "Bought (kg/week)",
+    "default": 42.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Money wasted",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Wasted (kg/month)",
+    "default": 26.0
+   },
+   {
+    "label": "Average price (\u20ac/kg)",
+    "default": 4.8
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Meals from leftovers",
+  "unit": "meals",
+  "fields": [
+   {
+    "label": "Leftovers (kg)",
+    "default": 3.2
+   },
+   {
+    "label": "Portion (kg)",
+    "default": 0.4
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "CO2 from wasted food",
+  "unit": "kg CO2/year",
+  "fields": [
+   {
+    "label": "Wasted (kg/week)",
+    "default": 6.5
+   },
+   {
+    "label": "Factor (kg CO2/kg)",
+    "default": 2.5
+   }
+  ],
+  "expr": "a*b*52"
+ },
+ {
+  "name": "Stale bread cost",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Slices wasted per week",
+    "default": 14.0
+   },
+   {
+    "label": "Price per slice (\u20ac)",
+    "default": 0.18
+   }
+  ],
+  "expr": "a*b*4.33"
+ },
+ {
+  "name": "Expiry risk value",
+  "unit": "\u20ac at risk",
+  "fields": [
+   {
+    "label": "Items expiring soon",
+    "default": 9.0
+   },
+   {
+    "label": "Average value (\u20ac)",
+    "default": 3.2
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Portion total needed",
+  "unit": "g",
+  "fields": [
+   {
+    "label": "People",
+    "default": 6.0
+   },
+   {
+    "label": "Portion per person (g)",
+    "default": 180.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Shopping overbuy",
+  "unit": "\u20ac over plan",
+  "fields": [
+   {
+    "label": "Actually spent (\u20ac)",
+    "default": 145.0
+   },
+   {
+    "label": "Planned (\u20ac)",
+    "default": 120.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Compost diverted",
+  "unit": "kg/year",
+  "fields": [
+   {
+    "label": "Composted (kg/week)",
+    "default": 4.2
+   },
+   {
+    "label": "Weeks",
+    "default": 52.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Freezer portions",
+  "unit": "portions",
+  "fields": [
+   {
+    "label": "Batch cooked (kg)",
+    "default": 2.4
+   },
+   {
+    "label": "Portion (kg)",
+    "default": 0.35
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Plate waste share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Plate waste (kg)",
+    "default": 18.0
+   },
+   {
+    "label": "Food served (kg)",
+    "default": 240.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Saving if waste is cut",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Monthly waste cost (\u20ac)",
+    "default": 125.0
+   },
+   {
+    "label": "Cut (%)",
+    "default": 40.0
+   }
+  ],
+  "expr": "a*b/100"
+ }
+]
